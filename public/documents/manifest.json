@@ -1,0 +1,10 @@
+{
+  "watermark": "FICTIONAL DEMO",
+  "source": "seeded-static-asset",
+  "documents": [
+    { "id": "doc-zenith-041", "fileName": "ZNL-26-041-FICTIONAL-DEMO.pdf", "accountId": "acct-zenith", "invoiceId": "inv-zenith-041", "assetPath": "/documents/fictional-invoice-scan.svg" },
+    { "id": "doc-zenith-039", "fileName": "ZNL-26-039-FICTIONAL-DEMO.pdf", "accountId": "acct-zenith", "invoiceId": "inv-zenith-039", "assetPath": "/documents/fictional-invoice-scan.svg" },
+    { "id": "doc-zenith-036", "fileName": "ZNL-26-036-FICTIONAL-DEMO.pdf", "accountId": "acct-zenith", "invoiceId": "inv-zenith-036", "assetPath": "/documents/fictional-invoice-scan.svg" },
+    { "id": "doc-zenith-034", "fileName": "ZNL-26-034-FICTIONAL-DEMO.pdf", "accountId": "acct-zenith", "invoiceId": "inv-zenith-034", "assetPath": "/documents/fictional-invoice-scan.svg" }
+  ]
+}

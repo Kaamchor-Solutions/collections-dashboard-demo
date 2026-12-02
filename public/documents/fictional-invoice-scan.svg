@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#f5f0e8"/>
+  <rect x="72" y="60" width="1056" height="680" rx="12" fill="#fffdf9" stroke="#d6c7b4" stroke-width="4"/>
+  <text x="108" y="128" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#1d2928">LEDGERLINE MEDIA HOUSE</text>
+  <text x="108" y="170" font-family="Arial, sans-serif" font-size="17" fill="#54615e">Fictional invoice scan · FICTIONAL DEMO</text>
+  <text x="830" y="128" font-family="Arial, sans-serif" font-size="20" fill="#1d2928">INVOICE ZNL/26-041</text>
+  <line x1="108" x2="1090" y1="212" y2="212" stroke="#d6c7b4" stroke-width="2"/>
+  <text x="108" y="260" font-family="Arial, sans-serif" font-size="18" fill="#54615e">Bill to</text>
+  <text x="108" y="292" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#1d2928">Zenith Consumer Ltd.</text>
+  <text x="108" y="326" font-family="Arial, sans-serif" font-size="17" fill="#54615e">Mumbai · GSTIN 00AAAAA0000A0Z0</text>
+  <rect x="108" y="374" width="982" height="52" rx="5" fill="#e9f0ed"/>
+  <text x="130" y="408" font-family="Arial, sans-serif" font-size="18" fill="#1d2928">National media buying and campaign retainer · May 2026</text>
+  <text x="860" y="408" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1d2928">₹28,50,000</text>
+  <text x="108" y="504" font-family="Arial, sans-serif" font-size="18" fill="#54615e">Payment due</text>
+  <text x="108" y="540" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#1d2928">02 Jun 2026</text>
+  <text x="108" y="620" font-family="Arial, sans-serif" font-size="18" fill="#b25c43">DEMO ONLY · NO STATUTORY VALUE · NO PAYMENT REQUEST</text>
+  <text x="108" y="690" font-family="Arial, sans-serif" font-size="15" fill="#7a847f">Synthetic source asset for Ledgerline collections command-centre prototype.</text>
+</svg>
